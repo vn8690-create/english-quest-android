@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.EnglishQuest" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FFFBF2</item>
+        <item name="android:navigationBarColor">#FFFBF2</item>
+    </style>
+</resources>
